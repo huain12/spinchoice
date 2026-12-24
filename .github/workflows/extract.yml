@@ -15,7 +15,7 @@ jobs:
           for f in google*.html BingSiteAuth.xml pins.html; do [ -e "$f" ] && cp -a "$f" /tmp/preserve/ || true; done
           [ -d assets/pins ] && cp -a assets/pins /tmp/preserve/assets/ || true
           [ -d .github ] && cp -a .github /tmp/preserve/ || true
-          unzip -o spinchoice.zip -d /tmp/site
+          unzip -o spinchoice-ads-heavy.zip -d /tmp/site
           echo "--- zip contents ---"
           find /tmp/site -maxdepth 2 | head -100
           SRC=/tmp/site
